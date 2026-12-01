@@ -6,7 +6,7 @@ export default {
   "author": "The Great Lakes Sports Podcast",
   "team": "michigan",
   "sport": "Football",
-  "category": "michigan",
+  "category": "college",
   "readTime": "6 min",
   "image": null,
   "tags": [

@@ -1,6 +1,6 @@
 export default {
   "id": "lions-titans-real-season-2026",
-  "title": "Lions Survive the Titans 31-24, and Now the Real Season Start",
+  "title": "Lions Survive the Titans 31-24, and Now the Real Season Starts",
   "excerpt": "Detroit moves to 10-3 after holding off Tennessee, but injuries and four crucial remaining games will test the Lions down the stretch.",
   "date": "2026-12-14",
   "author": "The Great Lakes Sports Podcast",

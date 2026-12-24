@@ -1,0 +1,41 @@
+export default {
+  "id": "tigers-life-after-skubal-2026",
+  "title": "Life After Skubal: The Tigers’ Offseason So Far",
+  "excerpt": "A look at Detroit’s offseason moves, remaining roster holes and what to expect when the MLB lockout ends.",
+  "date": "2026-12-24",
+  "author": "Great Lakes Sports Podcast",
+  "team": "tigers",
+  "sport": "Baseball",
+  "category": "tigers",
+  "readTime": "4 min",
+  "image": null,
+  "tags": [
+    "Detroit Tigers",
+    "Tarik Skubal",
+    "Scott Harris",
+    "MLB",
+    "Offseason"
+  ],
+  "body": [
+    "For the first time in years, the Detroit Tigers’ winter doesn’t revolve around Tarik Skubal. The two-time Cy Young winner was traded to the Dodgers in August and signed a nine-year, $450 million deal with the Mets in November. What he left behind is a team that went 76-86, finished fourth in the AL Central and has a lot to prove.",
+    "## A busy November",
+    "With a lockout looming, president of baseball operations Scott Harris moved early. His biggest swing was Kevin Gausman on a one-year, $25 million deal. Gausman has a strong track record,  and was even in the running for AL Cy Young but he is coming off a 4.51 ERA, so this is a bet on a rebound.",
+    "The bullpen got Emilio Pagán (one year, about $11 million), the early favorite to close now that Kenley Jansen has left for San Francisco. Jacob Waguespack returns after a sharp stint in Detroit.",
+    "Harris also added Luis Gil, the 2024 AL Rookie of the Year, as a low-cost upside play after two injury-hit seasons, and infielder Ha-Seong Kim on a one-year deal. Our possible new ace Troy Melton got a six-year, $46.5 million extension, the clearest long-term commitment of the winter.",
+    "## The holes that remain",
+    "The rotation has names but no obvious ace after Skubal. Framber Valdez leads a group that includes Gausman, Melton, Drew Anderson and Gil. It could be good, but it has little room for injuries. Personally we are in dire need for a full rotation.",
+    "The bullpen was a glaring weakness in 2026. 32 blown saves out of 64 opportunities, 20+ losses from games leading by the 6th inning, and 52 losses with games scoring 6 or more runs. Moral of the story the team needs more arms that miss bats",
+    "The lineup is the biggest worry. Kim hit just .116 with Atlanta last season, and second and third base look thin. A lot rides on Riley Greene, Spencer Torkelson and Kerry Carpenter.",
+    "## Then everything stopped",
+    "Owners locked out the players on December 2. Major league signings and trades are frozen, and the sides remain far apart, with a salary cap the main fight. They met on December 17 without progress and aren’t expected to resume until January. The best we can hope for is a compromise and a steady spring.",
+    "## What to expect come spring",
+    "The first question is whether spring training starts on time. Pitchers and catchers would normally report to Lakeland around February 9, and exhibition games are set to begin February 19. A deal would likely be needed around February 1 to hold that schedule. The last lockout ran until March 10, so a late, compressed camp is a real possibility. Our expectation is that camp does not open on time.",
+    "When the freeze lifts, expect a scramble. The Tigers should be looking for another reliever and a bat. Raisel Iglesias has been linked to Detroit, Eugenio Suárez could address third base, and a reunion with Casey Mize or Jack Flaherty would add rotation depth. These are possibilities, not done deals.",
+    "In camp, watch three things:",
+    "Whether Gausman looks more like his old self than his 2026 version.",
+    "Who claims the last rotation spots and the late innings.",
+    "Whether Kim’s bat shows signs of life.",
+    "## The bottom line",
+    "Detroit has patched real holes without tying itself down, since most of the new contracts last one year. That looks like a team trying to compete in 2027 while keeping its options open. As the roster stands, a bounce back toward .500 and a run at a weak spot in the division seems more realistic than calling the Tigers favorites. One more good bat and reliever could change that."
+  ]
+};
